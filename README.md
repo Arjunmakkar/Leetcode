@@ -145,6 +145,7 @@ My leetcode DSA solutions
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Arjunmakkar/Leetcode/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/Arjunmakkar/Leetcode/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/Arjunmakkar/Leetcode/tree/master/0043-multiply-strings) |
 | [0070-climbing-stairs](https://github.com/Arjunmakkar/Leetcode/tree/master/0070-climbing-stairs) |
