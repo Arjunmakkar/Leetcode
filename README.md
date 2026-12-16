@@ -27,6 +27,7 @@ My leetcode DSA solutions
 | [0088-merge-sorted-array](https://github.com/Arjunmakkar/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Arjunmakkar/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0135-candy](https://github.com/Arjunmakkar/Leetcode/tree/master/0135-candy) |
+| [0139-word-break](https://github.com/Arjunmakkar/Leetcode/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Arjunmakkar/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0164-maximum-gap](https://github.com/Arjunmakkar/Leetcode/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Arjunmakkar/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -67,6 +68,7 @@ My leetcode DSA solutions
 | [0037-sudoku-solver](https://github.com/Arjunmakkar/Leetcode/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/Arjunmakkar/Leetcode/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/Arjunmakkar/Leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0139-word-break](https://github.com/Arjunmakkar/Leetcode/tree/master/0139-word-break) |
 | [0142-linked-list-cycle-ii](https://github.com/Arjunmakkar/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/Arjunmakkar/Leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Arjunmakkar/Leetcode/tree/master/0202-happy-number) |
@@ -250,6 +252,7 @@ My leetcode DSA solutions
 | [0064-minimum-path-sum](https://github.com/Arjunmakkar/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/Arjunmakkar/Leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Arjunmakkar/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0139-word-break](https://github.com/Arjunmakkar/Leetcode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Arjunmakkar/Leetcode/tree/master/0198-house-robber) |
 | [0435-non-overlapping-intervals](https://github.com/Arjunmakkar/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/Arjunmakkar/Leetcode/tree/master/0509-fibonacci-number) |
@@ -341,6 +344,7 @@ My leetcode DSA solutions
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Arjunmakkar/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0043-multiply-strings](https://github.com/Arjunmakkar/Leetcode/tree/master/0043-multiply-strings) |
 | [0125-valid-palindrome](https://github.com/Arjunmakkar/Leetcode/tree/master/0125-valid-palindrome) |
+| [0139-word-break](https://github.com/Arjunmakkar/Leetcode/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/Arjunmakkar/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Arjunmakkar/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/Arjunmakkar/Leetcode/tree/master/0344-reverse-string) |
@@ -508,6 +512,7 @@ My leetcode DSA solutions
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Arjunmakkar/Leetcode/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Arjunmakkar/Leetcode/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/Arjunmakkar/Leetcode/tree/master/0509-fibonacci-number) |
 ## Interactive
 |  |
@@ -531,4 +536,12 @@ My leetcode DSA solutions
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Arjunmakkar/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Arjunmakkar/Leetcode/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Arjunmakkar/Leetcode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
