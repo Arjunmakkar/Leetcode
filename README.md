@@ -16,6 +16,7 @@ My leetcode DSA solutions
 | [0039-combination-sum](https://github.com/Arjunmakkar/Leetcode/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/Arjunmakkar/Leetcode/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/Arjunmakkar/Leetcode/tree/master/0045-jump-game-ii) |
+| [0048-rotate-image](https://github.com/Arjunmakkar/Leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Arjunmakkar/Leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Arjunmakkar/Leetcode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Arjunmakkar/Leetcode/tree/master/0055-jump-game) |
@@ -152,6 +153,7 @@ My leetcode DSA solutions
 | [0007-reverse-integer](https://github.com/Arjunmakkar/Leetcode/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/Arjunmakkar/Leetcode/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/Arjunmakkar/Leetcode/tree/master/0043-multiply-strings) |
+| [0048-rotate-image](https://github.com/Arjunmakkar/Leetcode/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/Arjunmakkar/Leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Arjunmakkar/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/Arjunmakkar/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
@@ -261,6 +263,7 @@ My leetcode DSA solutions
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Arjunmakkar/Leetcode/tree/master/0037-sudoku-solver) |
+| [0048-rotate-image](https://github.com/Arjunmakkar/Leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Arjunmakkar/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Arjunmakkar/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/Arjunmakkar/Leetcode/tree/master/0064-minimum-path-sum) |
