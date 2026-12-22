@@ -53,6 +53,7 @@ My leetcode DSA solutions
 | [0746-min-cost-climbing-stairs](https://github.com/Arjunmakkar/Leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/Arjunmakkar/Leetcode/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/Arjunmakkar/Leetcode/tree/master/0912-sort-an-array) |
+| [1046-last-stone-weight](https://github.com/Arjunmakkar/Leetcode/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/Arjunmakkar/Leetcode/tree/master/1094-car-pooling) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Arjunmakkar/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1480-running-sum-of-1d-array](https://github.com/Arjunmakkar/Leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -347,6 +348,7 @@ My leetcode DSA solutions
 | [0347-top-k-frequent-elements](https://github.com/Arjunmakkar/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Arjunmakkar/Leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0912-sort-an-array](https://github.com/Arjunmakkar/Leetcode/tree/master/0912-sort-an-array) |
+| [1046-last-stone-weight](https://github.com/Arjunmakkar/Leetcode/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/Arjunmakkar/Leetcode/tree/master/1094-car-pooling) |
 ## Prefix Sum
 |  |
